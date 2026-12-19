@@ -1,0 +1,6 @@
+_brief/
+*.zip
+*.txt
+!public/**/*.txt
+.netlify/
+.env*

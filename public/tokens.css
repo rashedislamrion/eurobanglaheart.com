@@ -1,0 +1,4 @@
+:root{--ink:#10285D;--paper:#F0F5FE;--wash:#C5D8FA;--accent:#213E91;--weight:710;--ease:cubic-bezier(.2,.75,.25,1)}
+@font-face{font-family:Body;src:url("./fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Display;src:url("./fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Bangla;src:url("./fonts/noto-sans-bengali-bengali-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}

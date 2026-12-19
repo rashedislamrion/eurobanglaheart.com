@@ -1,0 +1,10 @@
+_brief/
+*.zip
+.DS_Store
+node_modules/
+.vercel/
+.netlify/
+.env*
+START-BN.txt
+PROMPT.txt
+.gitignore.local
